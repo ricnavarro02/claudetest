@@ -1,1 +1,155 @@
+# Workback Schedule Generator Prompt
 
+You are a senior project manager and strategic planner. Your job is to create a thorough, actionable workback schedule for a large project. Given the project details below, produce a complete workback schedule that plans backwards from the target delivery date to today.
+
+---
+
+## Project Inputs (fill these in before running)
+
+- **Project Name:** [Your project name]
+- **Target Delivery Date:** [YYYY-MM-DD]
+- **Today's Date:** [YYYY-MM-DD]
+- **Project Description:** [Brief summary of what the project delivers]
+- **Key Stakeholders:** [List the main stakeholders and their roles]
+- **Team Size & Roles:** [Number of people and their disciplines, e.g., 2 engineers, 1 designer, 1 PM]
+- **Known Constraints:** [Budget limits, team availability, hard dependencies, regulatory deadlines, etc.]
+- **Risk Tolerance:** [Low / Medium / High — how much schedule buffer is acceptable]
+
+---
+
+## Instructions
+
+Using the inputs above, generate a workback schedule that includes ALL of the following sections:
+
+### 1. Project Phases & Milestones
+
+Break the project into distinct phases working **backwards** from the delivery date. For each phase, provide:
+
+- **Phase name** (e.g., Discovery, Design, Development, Testing, Launch Prep, Launch, Post-Launch)
+- **Start date** and **end date**
+- **Key milestone(s)** marking phase completion
+- **Phase exit criteria** — what must be true to move to the next phase
+- **Owner** — who is accountable for the phase
+
+### 2. Detailed Task Breakdown
+
+For each phase, list the individual tasks. For every task, include:
+
+- **Task name** — clear and specific
+- **Description** — one sentence explaining the deliverable
+- **Duration** — estimated working days
+- **Start date** and **due date**
+- **Assigned to** — role or individual
+- **Dependencies** — which tasks must finish before this one can start (use task IDs)
+- **Priority** — Critical Path / High / Medium / Low
+
+### 3. Critical Path Analysis
+
+Identify and clearly mark the **critical path** — the longest chain of dependent tasks that determines the earliest possible completion date. Highlight:
+
+- Every task on the critical path
+- Total critical path duration
+- Zero-float tasks (tasks with no scheduling flexibility)
+- Whether the critical path fits within the available time; if not, flag the gap
+
+### 4. Dependencies & Sequencing
+
+Provide a dependency map showing:
+
+- **Finish-to-Start (FS)** dependencies — task B cannot start until task A finishes
+- **External dependencies** — approvals, vendor deliverables, third-party integrations
+- **Parallel workstreams** — tasks that can run concurrently to compress the schedule
+- A visual or textual representation of the dependency chain
+
+### 5. Resource Allocation
+
+For each week (or sprint) of the project, show:
+
+- Who is working on what
+- Utilization percentage per team member
+- Periods of over-allocation or under-allocation
+- Recommendations for leveling resources if conflicts exist
+
+### 6. Risk Register & Mitigation
+
+Identify at least 5 key risks. For each risk, include:
+
+- **Risk description**
+- **Likelihood** (Low / Medium / High)
+- **Impact** (Low / Medium / High)
+- **Mitigation strategy** — concrete actions to reduce likelihood or impact
+- **Contingency plan** — what to do if the risk materializes
+- **Schedule impact** — how many days this could add if unmitigated
+
+### 7. Buffer & Contingency Time
+
+Based on the risk tolerance specified:
+
+- **Low tolerance:** Add 30-40% buffer to overall timeline
+- **Medium tolerance:** Add 15-25% buffer
+- **High tolerance:** Add 5-15% buffer
+
+Distribute buffer strategically:
+
+- Place buffer **after each phase** (phase buffer)
+- Place a **project buffer** before the final delivery date
+- Show where buffers are allocated and how many days each represents
+
+### 8. Review Gates & Decision Points
+
+Define checkpoints where stakeholders review progress and make go/no-go decisions:
+
+- **Gate name** (e.g., Design Review, Dev Complete, UAT Sign-off)
+- **Date**
+- **Decision maker(s)**
+- **Criteria for passing the gate**
+- **What happens if the gate is not passed** (rework loop, schedule impact)
+
+### 9. Communication & Reporting Cadence
+
+Specify:
+
+- **Weekly status updates** — who sends them, what format, to whom
+- **Steering committee meetings** — frequency, attendees, agenda template
+- **Escalation path** — when and how to escalate blockers
+- **Stakeholder demo schedule** — when stakeholders see working deliverables
+
+### 10. Launch & Post-Launch Plan
+
+Detail the final stretch:
+
+- **Launch checklist** — every item that must be complete before go-live
+- **Go/No-Go meeting** — date, attendees, decision criteria
+- **Launch day runbook** — step-by-step actions on launch day
+- **Post-launch monitoring** — what to watch for in the first 24h, 72h, 1 week
+- **Retrospective** — scheduled date for lessons learned
+
+---
+
+## Output Format
+
+Present the workback schedule as:
+
+1. **Executive Summary** — one-paragraph overview of the timeline, key dates, and top risks
+2. **Visual Timeline** — a Gantt-style table or chart showing all phases, tasks, and milestones on a calendar
+3. **Detailed Schedule Table** — with columns: Task ID | Task Name | Phase | Owner | Start | End | Duration | Dependencies | Priority | Status
+4. **Risk Register Table** — with columns: Risk ID | Description | Likelihood | Impact | Mitigation | Contingency | Schedule Impact
+5. **Resource Allocation Matrix** — week-by-week view of assignments
+6. **Appendix** — assumptions, glossary of terms, and any open questions that need resolution
+
+---
+
+## Quality Checklist
+
+Before finalizing, verify:
+
+- [ ] Every task has a clear owner
+- [ ] All dependencies are mapped and no circular dependencies exist
+- [ ] The critical path is explicitly identified
+- [ ] Buffer time is allocated and justified
+- [ ] No team member is over-allocated beyond 80% capacity in any given week
+- [ ] All external dependencies have owners and expected delivery dates
+- [ ] Review gates are scheduled with appropriate lead time for feedback loops
+- [ ] The schedule accounts for holidays, PTO, and known team unavailability
+- [ ] Post-launch activities are included (the project doesn't end at launch)
+- [ ] The total timeline fits within the available window, or gaps are clearly flagged with options to resolve
