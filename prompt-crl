@@ -1,0 +1,311 @@
+# Community Recognized Leaders — Workback Schedule & Execution Plan
+
+INTERNAL USE ONLY | CONFIDENTIAL
+
+You are a senior project manager and strategic planner at a major technology company. Your job is to create a thorough, actionable workback schedule for the project described below. Produce a complete workback schedule that plans backwards from the target delivery date to today, incorporating every detail provided.
+
+---
+
+## Project Inputs
+
+- **Project Name:** Community Recognized Leaders
+- **Program Owner:** Ricardo (Accountable)
+- **Execution Lead:** Cat (Responsible, ramping — 60% capacity through March, 80% from April, 100% from May)
+- **Executive Sponsor:** Esther (Approval Authority)
+- **Hard Veto Gates:** PR / Legal / Brand
+- **Cohort Size:** 25 (locked — no range language permitted)
+- **Today's Date:** 2026-02-17
+- **Target Delivery Date:** June 30, 2026 (post-WWDC stabilization underway)
+- **Final Close Date:** July 25, 2026 (retrospective complete, Year 2 framing delivered)
+
+### Two-Beat Launch Cadence
+
+- **Beat 1 — April 18, 2026:** Initiative announcement (blog, email, Newsroom). No individuals named. Initiative framing only.
+- **Beat 2 — June 9–13, 2026 (WWDC week):** Full cohort reveal. All 25 named publicly. On-stage recognition moment + Wednesday evening Community Meetup (6:30–9:00 PM).
+
+### Team & Roles
+
+| Role | Person | Capacity Notes |
+|------|--------|----------------|
+| Program Owner / Sole Executive Spokesperson | Ricardo | 100% throughout; carries all executive-facing and PR/Legal deliverables in Phase 0–1 |
+| Execution Lead | Cat | 60% Feb–Mar; 80% Apr; 100% May–Jul. NO executive-facing deliverables until Phase 2 |
+| Executive Sponsor / Approval Authority | Esther | Key checkpoints: Mar 7 commitment, Jun 2 briefing, Jun 6 go/no-go, Jul 8 FY27 alignment |
+| External: Marcom | Marcom team | Blog draft, social amplification kit |
+| External: PR/Legal | PR/Legal team | Brand name validation, announcement sign-off, individual vetting (25 people), script approval |
+| External: Agency | Naming agency | Brand naming deliverable |
+| External: Events/DevCenter Ops | Events team | WWDC venue, AV, logistics, stage time |
+
+### Known Constraints
+
+1. **Cat's capacity ramp** — only 60% through March, cannot carry executive-facing work until May
+2. **Single spokesperson rule** — Ricardo is the sole spokesperson in all executive settings; Cat supports on operational detail only if directly asked
+3. **PR/Legal vetting timeline** — 25 individuals must be vetted within a 4-week window (Apr 14 – May 9)
+4. **WWDC dates are immovable** — June 9–13, 2026
+5. **April 18 announcement date is immovable** once Phase 0 exit gate is passed
+6. **No public nomination model** — Apple selects, Apple vets, Apple approves
+7. **Messaging freeze after March 14** — all locked parameters documented; changes require written justification and Ricardo + Esther dual sign-off
+8. **Prior failure patterns to prevent:** cohort size oscillation (20→50), multiple speakers in exec settings, range language ("20–30"), uncoordinated narrative across presenters
+
+### Risk Tolerance
+
+- **Medium** — 15–25% buffer target across the 112 available working days
+
+### Locked Parameters (frozen after March 14 Phase 0 exit)
+
+| Parameter | Locked Value |
+|-----------|-------------|
+| Cohort size | 25 |
+| Growth model | 25 → 35 → 50 over 3 years with alumni layer |
+| Selection criteria | 3 pillars: Apple values alignment, sustained community impact, global representation |
+| Aggregate reach claim | 1M+ developers |
+| Two-beat cadence | April = initiative only; WWDC = people |
+| Spokesperson rule | Ricardo is sole spokesperson in all executive settings |
+| Selection model | Apple selects, Apple vets, Apple approves. No public nomination. |
+| Wednesday meetup format | Evening meetup 6:30–9:00 PM. Not a full-day event. |
+
+---
+
+## Instructions
+
+Using the project inputs above, generate a workback schedule that includes ALL of the following sections. The schedule must span February 17 through July 25, 2026 (112 working days).
+
+### 1. Executive Summary
+
+Write a single paragraph covering: total timeline, five phases, two-beat cadence, critical path duration vs. available days, buffer allocation, and top 3 risks. Be specific with dates and numbers.
+
+### 2. Project Phases & Milestones
+
+Organize into exactly five phases:
+
+| Phase | Name | Dates | Working Days | Owner |
+|-------|------|-------|-------------|-------|
+| 0 | Alignment & Lock | Feb 17 – Mar 14 | 20 | Ricardo |
+| 1 | April Announcement Prep | Mar 15 – Apr 18 | 25 | Ricardo (Cat supports from April at 80%) |
+| 2 | Cohort Selection & Vetting | Apr 19 – May 16 | 20 | Ricardo accountable; Cat tracking at 80–100% |
+| 3 | WWDC Activation | May 17 – Jun 13 | 20 | Ricardo (exec briefing, on-stage); Cat (meetup, cohort prep) |
+| 4 | Post-WWDC Stabilization | Jun 14 – Jul 25 | 30 | Ricardo accountable; Cat (data collection) |
+
+For each phase provide:
+- Phase name, start/end dates, working days
+- Objective (one sentence)
+- Phase owner
+- Key milestones with specific dates
+- Exit criteria as a checklist of binary TRUE/FALSE conditions
+- Buffer days allocated and their purpose
+
+### 3. Detailed Task Breakdown
+
+For each phase, list every task with columns:
+- **Task ID** (format: PhaseNumber.TaskNumber, e.g., 0.1, 1.4, 3.11)
+- **Task Name** — clear and specific
+- **Description** — one sentence explaining the deliverable
+- **Duration** — working days
+- **Start date** and **due date**
+- **Owner** — specific person or team
+- **Dependencies** — which task IDs must complete first
+- **Priority** — Critical Path / High / Medium / Low
+
+Key tasks to include:
+
+**Phase 0:** "Why 25" rationale document, selection criteria narrative (3 pillars), 1M+ reach validation, growth narrative with alumni model, executive deck rebuild (incorporating Joz feedback), Esther deck preview, Esther commitment checkpoint (Mar 7 — HARD GATE), PR/Legal early consult scheduling, messaging freeze documentation, Phase 0 exit gate review
+
+**Phase 1:** Blog creative brief to Marcom, brand name validation request to Legal, agency brand naming kickoff, blog draft v1 from Marcom, blog review cycle, brand name Legal validation, email draft, blog v2 with revisions, Newsroom placement brief, PR/Legal review of all announcement materials, LT briefing deck prep, LT briefing delivery, PR/Legal sign-off (HARD GATE — Apr 11), PR vetting of 25 initiated, April announcement ships (Apr 18), Phase 1 exit gate
+
+**Phase 2:** PR vetting tracker setup, individual outreach batch 1 (13 people), individual outreach batch 2 (12 people), participation agreement drafting, participation agreement Legal review, bio/photo asset collection, PR vetting midpoint check, alternate candidates identified (3 backups), all 25 PR/Legal cleared (HARD GATE — May 9), all 25 agreements signed, bio/photo assets collected, 24-month social media audit, final cohort roster locked, Phase 2 exit gate
+
+**Phase 3:** On-stage script draft, Wednesday meetup logistics plan, cohort prep session content, cohort prep session delivered, social amplification kit development, social kit PR/Legal review, social kit finalized, on-stage script PR/Legal review, on-stage script final approval (HARD GATE — May 30), executive briefing pack preparation, executive briefing pack delivered (HARD GATE — Jun 2), media readiness briefing, meetup run-of-show finalized, WWDC logistics confirmed, WWDC on-stage reveal (Jun 9), Wednesday meetup execution (Jun 11), social kit distributed, Phase 3 exit gate
+
+**Phase 4:** 24hr sentiment scan, 72hr narrative check, 1-week media report, cohort member check-ins, LT impact report (HARD GATE — Jun 27, 10 business days post-WWDC), FY27 budget framing, FY27 Esther alignment, controversy response protocol (as needed), retrospective session (Jul 18), retrospective report + Year 2 recommendations, Phase 4 exit gate (Jul 25)
+
+### 4. Critical Path Analysis
+
+Identify the critical path — the longest chain of dependent tasks from project start to final delivery. Include:
+
+- The full critical path chain listed as Task IDs (e.g., 0.1 → 0.4 → 0.5 → ...)
+- Total critical path duration in working days
+- Available working days (112)
+- Float (buffer) in working days and as a percentage
+- Whether the critical path fits within available time
+- A table of **zero-float tasks** (tasks with no scheduling flexibility) showing Task ID, Task Name, Due Date, and why they have zero float
+
+The expected critical path runs through: "Why 25" rationale → growth narrative → exec deck rebuild → Esther preview → Esther checkpoint → Phase 0 gate → blog brief → blog draft → blog review → blog v2 → PR/Legal review → PR/Legal sign-off → PR vetting initiated → April announcement → Phase 1 gate → outreach batches → PR vetting complete → agreements signed → roster locked → Phase 2 gate → on-stage script → script review → script approval → exec briefing pack → exec briefing delivered → WWDC reveal → Phase 3 gate → LT impact report prep → LT impact report shipped.
+
+### 5. Dependencies & Sequencing
+
+Show:
+- **Phase-to-phase handoff criteria** — what Phase N must deliver before Phase N+1 can start
+- **External dependencies table** — dependency, owner, expected delivery, impact if late (Marcom blog, Legal brand name, PR/Legal vetting, Agency naming, Events logistics, Esther/Joz availability)
+- **Parallel workstreams** — pairs of tasks that can run concurrently because they have different owners and no dependency (e.g., "Why 25" rationale ∥ reach validation, blog brief ∥ brand name request, outreach ∥ social media audit, on-stage script ∥ meetup logistics, social kit ∥ exec briefing pack)
+
+### 6. Resource Allocation Matrix
+
+Create a **week-by-week table** (Feb 17 through Jul 25) showing what Ricardo, Cat, PR/Legal, Marcom, and Events are working on each week with approximate utilization.
+
+Critical constraints to reflect:
+- Cat at 60% (max 24 hrs/week) through March — only data validation and supporting tasks, NO executive-facing work
+- Cat at 80% (32 hrs/week) in April — blog coordination, email, Newsroom; still NO executive-facing deliverables
+- Cat at 100% (40 hrs/week) from May — full execution including outreach, agreements, meetup logistics
+- Ricardo at 100% throughout, carrying all executive-facing work
+- Flag **over-allocation periods** (e.g., Ricardo Apr 7–14 juggling LT briefing + PR sign-off; Ricardo May 26–Jun 2 on exec briefing + script + media brief; both during WWDC week Jun 9)
+- Provide **mitigation recommendations** for each over-allocation
+
+### 7. Risk Register & Mitigation
+
+Identify at minimum these 8 risks:
+
+| ID | Risk | Prob. | Impact | Why It Matters to This Program |
+|----|------|-------|--------|-------------------------------|
+| R1 | Esther introduces range language or alternative numbers in leadership setting | M | Critical | Repeats the Joz meeting failure that damaged credibility |
+| R2 | PR/Legal vetting of 25 falls behind by 1+ week | H | Critical | WWDC activation paused entirely |
+| R3 | Cat's capacity drops below projected ramp | M | High | Ricardo absorbs tasks, creating serial dependency |
+| R4 | Cohort member acts off-brand post-reveal | M | High | PR crisis during highest-visibility window |
+| R5 | Marcom delivers blog draft 1+ week late | M | High | Compresses PR/Legal review, jeopardizes Apr 18 |
+| R6 | Messaging drift — team member references program before announcement | L | High | Uncontrolled narrative before Beat 1 |
+| R7 | Scope creep — request to expand beyond 25 before WWDC | M | High | Re-vetting, logistics rework |
+| R8 | WWDC venue/stage time not confirmed by Jun 4 | L | High | Meetup and on-stage moment at risk |
+
+For each risk provide: description, likelihood, impact, mitigation strategy, contingency plan, owner, early warning signal, and schedule impact in days.
+
+### 8. Buffer & Contingency Time
+
+Allocate buffers consistent with **medium risk tolerance (15–25%)**:
+
+| Phase | Duration | Buffer Days | Buffer Location | Purpose |
+|-------|----------|-------------|-----------------|---------|
+| 0 | 20 days | 3 days | Mar 12–14 | Absorb Esther rescheduling or deck revision |
+| 1 | 25 days | 5 days | Built into PR/Legal review cycle | Absorb Marcom delays or Legal revisions |
+| 2 | 20 days | 2 days | May 14–16 | Absorb late agreements or vetting stragglers |
+| 3 | 20 days | 3 days | Jun 3–6 | Final-check window before WWDC week |
+| 4 | 30 days | 2 days | Jul 23–25 | Absorb retrospective scheduling conflicts |
+| Project | — | 5 days | Jul 26–Aug 1 | Used only if FY27 framing or retro delayed |
+
+Show total buffer (20 days), percentage of 112-day timeline (17.9%), and confirmation it falls within 15–25% medium tolerance range.
+
+### 9. Review Gates & Decision Points
+
+Define two gate sets:
+
+**Gate Set A — What must be TRUE before April 18 announcement:**
+- A1: Esther accepted locked proposal (25, no range, single spokesperson) — Mar 7 HARD GATE
+- A2: Executive deck incorporates all Joz feedback, walked through with Esther — Mar 12
+- A3: Blog, email, Newsroom copy PR/Legal signed off — Apr 11 HARD GATE
+- A4: Brand name validated by Legal (interim name acceptable) — Apr 4
+- A5: Internal LT briefing delivered — Apr 11 HARD GATE
+- A6: No individuals named in any shipped material — Apr 18 HARD GATE
+- A7: Messaging freeze in effect — Mar 14 HARD GATE
+
+**Gate Set B — What must be TRUE before WWDC reveal:**
+- B1: All 25 PR/Legal cleared — May 9 HARD GATE
+- B2: All 25 agreements signed — May 14 HARD GATE
+- B3: On-stage script approved (PR/Legal + Esther) — May 30 HARD GATE
+- B4: Executive briefing pack delivered to Esther/Joz — Jun 2 HARD GATE
+- B5: Cohort prep session completed — May 23 HARD GATE
+- B6: Social amplification kit approved — May 29 HARD GATE
+- B7: Wednesday meetup logistics confirmed — Jun 4 HARD GATE
+- B8: No embargo breaks — Jun 9 HARD GATE
+
+For each gate, define: what happens if not passed, and schedule impact in days.
+
+**Beat 2 Go/No-Go Meeting:** June 6 (Friday before WWDC). Attendees: Ricardo, Cat, Esther, PR/Legal lead. Decision authority: Esther (final), Ricardo (recommendation). All Gate Set B items evaluated TRUE/FALSE.
+
+### 10. Communication & Reporting Cadence
+
+Define:
+- **Weekly status updates:** 1-page Red/Yellow/Green format, sent by Ricardo to Cat + Esther every Monday 10 AM PT, starting Feb 24
+- **Steering meetings:** Ricardo + Cat weekly sync (Tuesdays); Esther alignment bi-weekly (alternating Wednesdays); PR/Legal weekly during Phase 2; cross-functional monthly (first Thursday)
+- **Escalation path:** 4 levels — L1 Operational (2+ day slip, 24hr resolution), L2 Cross-functional (3+ day external miss, 48hr escalation to Esther), L3 Executive (hard gate at risk, 24hr), L4 Crisis (public incident/embargo break, immediate)
+- **Stakeholder demo schedule:** Esther deck preview (Mar 4), Esther checkpoint (Mar 7), LT briefing (Apr 11), Exec briefing delivery (Jun 2), LT impact report (Jun 27)
+
+### 11. Launch & Post-Launch Plan
+
+Include:
+- **Beat 1 launch checklist** (April 18) — 8 items covering PR/Legal sign-offs, LT briefing, zero individuals named, messaging freeze
+- **Beat 2 launch checklist** (WWDC) — 10 items covering vetting, agreements, script, briefing, prep session, social kit, logistics, media readiness, embargo, run of show
+- **Beat 2 Go/No-Go meeting** details (Jun 6)
+- **WWDC week runbook** — minute-by-minute for Monday Jun 9 (on-stage reveal), Wednesday Jun 11 (meetup), Friday Jun 13 (close + Phase 3 gate)
+- **Post-launch monitoring:** 24hr sentiment scan, 72hr narrative check, 1-week media report, 2-week cohort check-ins with action thresholds
+- **Retrospective:** Jul 18, 90 minutes, Ricardo + Cat + Esther, output is written report + Year 2 recommendations by Jul 25
+
+### 12. Locked Data Table
+
+Present all locked parameters in a table with columns: Parameter, Locked Value, Lock Date, Owner, Cannot Change After. Emphasize that changes require written justification and Ricardo + Esther dual sign-off.
+
+### 13. Failure Modes
+
+Document three categories:
+
+**What would kill this program entirely:**
+1. Esther publicly contradicts locked parameters in a leadership setting
+2. PR/Legal vetting reveals disqualifying issues with 5+ members simultaneously with no replacement pipeline
+3. April announcement leaks named individuals, collapsing two-beat structure
+
+**What would damage the program owner's credibility:**
+1. Cohort size oscillates again in any executive-visible context
+2. Multiple voices answer program questions in executive settings
+3. An April deliverable ships without PR/Legal sign-off
+
+**What cannot happen again** (with table showing: failure pattern, what happened previously, structural prevention):
+- Cohort size oscillation → locked at 25 in writing, messaging freeze, dual sign-off for changes
+- Multiple speakers → single spokesperson rule documented
+- Uncoordinated narrative → Esther commitment checkpoint with explicit acceptance
+- Range language → zero tolerance, all materials reviewed before shipping
+
+**Early warning signals to monitor** (list of 8+ behavioral indicators)
+
+### 14. Appendix
+
+Include:
+- **Assumptions** (8 items: WWDC dates, Esther availability, PR/Legal capacity, Marcom turnaround, cohort responsiveness, Cat ramp, no comms freeze, agency parallel work)
+- **Glossary** (Beat 1, Beat 2, Hard Gate, Messaging Freeze, Single Spokesperson Rule, Participation Agreement, Social Amplification Kit, Community Meetup, Growth Model)
+- **Open questions requiring resolution** (5 items: brand architecture, final program name, pilot cohort eligibility, benefits framework details, on-stage spokesperson confirmation — each with needed-by date, owner, and impact if unresolved)
+
+---
+
+## Output Format
+
+Present the complete workback schedule as:
+
+1. **Executive Summary** — one paragraph
+2. **Phases & Milestones** — phase table + detailed exit criteria per phase
+3. **Detailed Task Breakdown** — one table per phase with all columns
+4. **Critical Path Analysis** — chain, duration, float, zero-float tasks table
+5. **Dependencies & Sequencing** — handoffs, external dependencies table, parallel workstreams
+6. **Resource Allocation Matrix** — week-by-week table with over-allocation flags
+7. **Risk Register** — full table with all 8+ risks
+8. **Buffer & Contingency** — phase buffer table + project buffer + summary
+9. **Review Gates** — Gate Set A table, Gate Set B table, gate failure consequences
+10. **Communication & Reporting** — status updates, meetings, escalation path, demo schedule
+11. **Launch & Post-Launch** — Beat 1 checklist, Beat 2 checklist, Go/No-Go, WWDC runbook, monitoring, retrospective
+12. **Locked Data Table** — all frozen parameters
+13. **Failure Modes** — kill scenarios, credibility risks, prevention table, early warnings
+14. **Appendix** — assumptions, glossary, open questions
+
+---
+
+## Quality Checklist
+
+Before finalizing, verify:
+
+- [ ] Every task has a single accountable owner (Ricardo or Cat — never both without clarity on who is accountable vs. responsible)
+- [ ] All dependencies are mapped and no circular dependencies exist
+- [ ] The critical path is explicitly identified and fits within 112 working days
+- [ ] Buffer totals 15–25% of timeline (medium risk tolerance)
+- [ ] Cat is never assigned executive-facing deliverables before May
+- [ ] Cat's weekly hours never exceed her capacity band (24h through Mar, 32h in Apr, 40h from May)
+- [ ] Ricardo is never assigned more than 100% — flag over-allocation with mitigation
+- [ ] All 8 hard gates are documented with failure consequences
+- [ ] No individuals are named in any Beat 1 (April) material
+- [ ] Single spokesperson rule is reflected in all executive-facing tasks
+- [ ] The two-beat cadence is structurally enforced (no task leaks names before WWDC)
+- [ ] All external dependencies have owners and expected delivery dates
+- [ ] Phase handoff criteria are binary (TRUE/FALSE), not subjective
+- [ ] Post-WWDC activities are included through Jul 25
+- [ ] Prior failure patterns (cohort oscillation, multiple speakers, range language, uncoordinated narrative) have structural preventions documented
+- [ ] WWDC dates (Jun 9–13) and April 18 announcement date are treated as immovable
+- [ ] The schedule accounts for the Go/No-Go meeting on June 6
+
+---
+
+*This document is the single source of truth for all execution, status updates, escalations, and decision gates from February 17 through July 25, 2026. Any proposed changes to locked elements require written justification and Ricardo + Esther approval.*
+
+*Document Owner: Ricardo | Classification: Internal / Confidential*
